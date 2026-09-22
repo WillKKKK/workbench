@@ -1,6 +1,6 @@
-// 由 update_workbench.py 自动生成 — 2026-09-21 10:27
+// 由 update_workbench.py 自动生成 — 2026-09-22 09:00
 const WINDOW_STATE = {
-  "generated_at": "2026-09-21 10:27",
+  "generated_at": "2026-09-22 09:00",
   "collaboration": {
     "status": "review",
     "status_text": "Hermes 验收中",
@@ -33,12 +33,12 @@ const WINDOW_STATE = {
       },
       {
         "label": "产出文件",
-        "val": "65",
+        "val": "66",
         "note": "稿件+日报"
       },
       {
         "label": "全库笔记",
-        "val": "322",
+        "val": "323",
         "note": "Markdown 文件"
       }
     ],
@@ -100,5 +100,5 @@ const WINDOW_STATE = {
       "note": "需个人访问链接"
     }
   ],
-  "timestamp": "2026-09-21 10:27"
+  "timestamp": "2026-09-22 09:00"
 };
